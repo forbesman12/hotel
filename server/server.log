@@ -1,0 +1,70 @@
+[dotenv@17.2.1] injecting env (10) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+🚀 Server running on port 4001
+📊 Environment: development
+🔗 Health check: http://localhost:4001/health
+📧 Notification status: http://localhost:4001/notifications/status
+📚 API docs: http://localhost:4001/
+✅ MongoDB Connected: localhost
+[642407b1-9b46-4cb6-9792-22eaa6e44e43] GET /health - ::1
+2025-09-02T07:20:27.003Z - GET /health
+[279adce9-fff3-4392-9ad5-6d57616d7dfa] GET /health - ::1
+2025-09-02T07:20:49.788Z - GET /health
+[a565b23a-85e4-4b09-a9fa-487a822b0e34] POST /api/bookings - ::1
+2025-09-02T07:20:50.313Z - POST /api/bookings
+📧 Sending booking confirmation with bank transfer instructions for booking 68b69ad2add6d244cd9dcc5a...
+Email sent successfully to alex.johnson@example.com: <98714abe-0c1e-f36e-fcc2-abf2e9b954b0@gmail.com>
+Email sent successfully to forbesfx9@gmail.com: <a57385a5-ae7b-e6eb-da16-7b3bbb1ac8e6@gmail.com>
+✅ Booking confirmation with bank transfer instructions sent to alex.johnson@example.com
+✅ Admin booking notification sent
+✅ Booking confirmation with bank transfer instructions sent to alex.johnson@example.com
+[6f4b8d18-3db1-466d-a1a8-ded5d39a982d] POST /api/bookings/lookup - ::1
+2025-09-02T07:20:53.566Z - POST /api/bookings/lookup
+[8dcef26b-dfdc-46fe-add1-58aa61a757c9] POST /api/bookings/admin/verify-payment/68b69ad2add6d244cd9dcc5a - ::1
+2025-09-02T07:20:54.083Z - POST /api/bookings/admin/verify-payment/68b69ad2add6d244cd9dcc5a
+[ed771c65-7636-42eb-842f-749e4e427c9b] POST /api/bookings/admin/verify-payment/68b69ad2add6d244cd9dcc5a - ::1
+2025-09-02T07:20:54.088Z - POST /api/bookings/admin/verify-payment/68b69ad2add6d244cd9dcc5a
+[beed105d-39b8-4660-a719-b0e46ab83b8d] DELETE /api/bookings/68b69ad2add6d244cd9dcc5a - ::1
+2025-09-02T07:20:54.091Z - DELETE /api/bookings/68b69ad2add6d244cd9dcc5a
+📧 Sending cancellation notification for booking 68b69ad2add6d244cd9dcc5a...
+Email sent successfully to alex.johnson@example.com: <deaacb74-fc08-fe2e-9e91-c3e3f958cb7d@gmail.com>
+ Cancellation notification sent to alex.johnson@example.com
+📧 Cancellation notification result: {
+  success: true,
+  messageId: '<deaacb74-fc08-fe2e-9e91-c3e3f958cb7d@gmail.com>'
+}
+[0d252c76-4cf8-4000-a7db-7d9e0fe963dc] GET /health - ::1
+2025-09-02T07:21:37.924Z - GET /health
+[83fd9510-1217-4ba2-989e-3b924d6d46ef] POST /api/bookings - ::1
+2025-09-02T07:21:38.436Z - POST /api/bookings
+📧 Sending booking confirmation with bank transfer instructions for booking 68b69b02add6d244cd9dcc5f...
+Email sent successfully to alex.johnson@example.com: <6d437da8-b9f5-1770-3361-63e2bc5b8d3e@gmail.com>
+Email sent successfully to forbesfx9@gmail.com: <9dc863a3-8077-ea04-f2c7-2c133aa93214@gmail.com>
+✅ Booking confirmation with bank transfer instructions sent to alex.johnson@example.com
+✅ Admin booking notification sent
+✅ Booking confirmation with bank transfer instructions sent to alex.johnson@example.com
+[8822f31b-3808-4c7d-b2f5-d279d9e94b2d] POST /api/bookings/lookup - ::1
+2025-09-02T07:21:41.870Z - POST /api/bookings/lookup
+[1c33fa02-2370-4240-a681-7afcb229dcc9] POST /api/bookings/admin/verify-payment/68b69b02add6d244cd9dcc5f - ::1
+2025-09-02T07:21:42.386Z - POST /api/bookings/admin/verify-payment/68b69b02add6d244cd9dcc5f
+[3e42f3a0-445b-4c00-a32f-94b7d73072e6] POST /api/bookings/admin/verify-payment/68b69b02add6d244cd9dcc5f - ::1
+2025-09-02T07:21:42.391Z - POST /api/bookings/admin/verify-payment/68b69b02add6d244cd9dcc5f
+[4d456eab-c246-48bb-bc2f-e6730509bda8] DELETE /api/bookings/68b69b02add6d244cd9dcc5f - ::1
+2025-09-02T07:21:42.393Z - DELETE /api/bookings/68b69b02add6d244cd9dcc5f
+📧 Sending cancellation notification for booking 68b69b02add6d244cd9dcc5f...
+Email sent successfully to alex.johnson@example.com: <fa9cf81f-18e1-39fa-8f13-c034d4abff45@gmail.com>
+ Cancellation notification sent to alex.johnson@example.com
+📧 Cancellation notification result: {
+  success: true,
+  messageId: '<fa9cf81f-18e1-39fa-8f13-c034d4abff45@gmail.com>'
+}
+[46899153-42a7-4f28-a2bb-88de16301fe4] OPTIONS /api/bookings - ::1
+[dea1376f-5aa4-49f1-95ea-5dff456a0fe3] POST /api/bookings - ::1
+2025-09-02T07:22:58.288Z - POST /api/bookings
+📧 Sending booking confirmation with bank transfer instructions for booking 68b69b52add6d244cd9dcc64...
+Email sent successfully to forbesfx9@gmail.com: <17707757-8d29-dcd0-f65b-49e04336608f@gmail.com>
+Email sent successfully to forbesman12@gmail.com: <17d8782b-6dba-4217-c11e-8e3100b1c252@gmail.com>
+✅ Booking confirmation with bank transfer instructions sent to forbesman12@gmail.com
+✅ Admin booking notification sent
+✅ Booking confirmation with bank transfer instructions sent to forbesman12@gmail.com
+[b6237a15-c4db-48d1-b85e-f54a287b70ca] GET /health - ::1
+2025-09-02T08:07:27.862Z - GET /health

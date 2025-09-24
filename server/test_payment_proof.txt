@@ -1,0 +1,12 @@
+PAYMENT PROOF - TEST FILE
+Bank Transfer Receipt
+========================
+Date: 2025-09-02T06:35:06.330Z
+From: John Doe Account
+To: Hotel ABC Account  
+Amount: $450.00
+Reference: BK9025242A88B8B4
+Transaction ID: TXN1756794906330
+Status: COMPLETED
+
+This is a test payment proof file for automated testing.

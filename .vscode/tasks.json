@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "Run server for endpoint testing",
+			"command": "node server/server.js",
+			"group": "test",
+			"isBackground": true
+		}
+	]
+}
